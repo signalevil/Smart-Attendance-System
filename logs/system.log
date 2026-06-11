@@ -1,0 +1,70 @@
+2026-06-11 22:27:37 - AttendanceSystem.camera - INFO - camera.py:172 - 开启打卡摄像头
+2026-06-11 22:27:39 - AttendanceSystem.deep_face - INFO - deep_face_service.py:29 - InsightFace模型加载耗时 1.84s
+2026-06-11 22:27:39 - AttendanceSystem.deep_face - INFO - deep_face_service.py:101 - 已加载 1 个人脸特征
+2026-06-11 22:27:40 - AttendanceSystem.camera - INFO - camera.py:183 - 眨眼检测器已启用
+2026-06-11 22:27:43 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 267.8ms, 结果code=746371, sim=0.507
+2026-06-11 22:27:44 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 246.6ms, 结果code=746371, sim=0.480
+2026-06-11 22:27:44 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 228.9ms, 结果code=746371, sim=0.465
+2026-06-11 22:27:45 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 237.4ms, 结果code=746371, sim=0.498
+2026-06-11 22:27:46 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 238.8ms, 未匹配到 (best_sim=0.389)
+2026-06-11 22:27:46 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 256.6ms, 结果code=746371, sim=0.467
+2026-06-11 22:27:47 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 249.1ms, 结果code=746371, sim=0.503
+2026-06-11 22:27:47 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 242.2ms, 结果code=746371, sim=0.500
+2026-06-11 22:27:48 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 251.0ms, 结果code=746371, sim=0.467
+2026-06-11 22:27:48 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 251.9ms, 结果code=746371, sim=0.492
+2026-06-11 22:27:49 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 248.0ms, 结果code=746371, sim=0.518
+2026-06-11 22:27:49 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 245.9ms, 结果code=746371, sim=0.482
+2026-06-11 22:27:50 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 263.8ms, 结果code=746371, sim=0.524
+2026-06-11 22:27:50 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 246.8ms, 结果code=746371, sim=0.494
+2026-06-11 22:27:51 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 246.3ms, 未匹配到 (best_sim=0.406)
+2026-06-11 22:27:51 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 248.5ms, 结果code=746371, sim=0.478
+2026-06-11 22:27:52 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 240.2ms, 结果code=746371, sim=0.465
+2026-06-11 22:27:52 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 248.4ms, 结果code=746371, sim=0.474
+2026-06-11 22:27:53 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 266.2ms, 结果code=746371, sim=0.461
+2026-06-11 22:27:53 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 235.2ms, 结果code=746371, sim=0.495
+2026-06-11 22:27:54 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 228.2ms, 结果code=746371, sim=0.469
+2026-06-11 22:27:54 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 248.8ms, 未匹配到 (best_sim=0.423)
+2026-06-11 22:27:55 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 214.1ms, 结果code=746371, sim=0.455
+2026-06-11 22:27:55 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 214.8ms, 结果code=746371, sim=0.472
+2026-06-11 22:27:56 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 256.3ms, 结果code=746371, sim=0.484
+2026-06-11 22:27:56 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 210.0ms, 结果code=746371, sim=0.493
+2026-06-11 22:27:57 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 227.1ms, 结果code=746371, sim=0.492
+2026-06-11 22:27:57 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 230.2ms, 结果code=746371, sim=0.485
+2026-06-11 22:27:58 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 239.7ms, 未匹配到 (best_sim=0.442)
+2026-06-11 22:27:58 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 223.0ms, 结果code=746371, sim=0.476
+2026-06-11 22:27:59 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 247.1ms, 结果code=746371, sim=0.464
+2026-06-11 22:27:59 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 247.7ms, 结果code=746371, sim=0.467
+2026-06-11 22:28:00 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 239.2ms, 结果code=746371, sim=0.506
+2026-06-11 22:28:00 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 229.4ms, 未匹配到 (best_sim=0.408)
+2026-06-11 22:28:01 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 258.2ms, 结果code=746371, sim=0.539
+2026-06-11 22:28:01 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 239.1ms, 结果code=746371, sim=0.488
+2026-06-11 22:28:02 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 240.6ms, 结果code=746371, sim=0.495
+2026-06-11 22:28:02 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 243.8ms, 结果code=746371, sim=0.509
+2026-06-11 22:28:03 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 259.2ms, 结果code=746371, sim=0.543
+2026-06-11 22:28:03 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 251.5ms, 未匹配到 (best_sim=0.419)
+2026-06-11 22:28:04 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 235.7ms, 未匹配到 (best_sim=0.362)
+2026-06-11 22:28:04 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 244.2ms, 结果code=746371, sim=0.470
+2026-06-11 22:28:05 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 241.6ms, 结果code=746371, sim=0.493
+2026-06-11 22:28:05 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 241.6ms, 结果code=746371, sim=0.472
+2026-06-11 22:28:06 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 261.9ms, 结果code=746371, sim=0.502
+2026-06-11 22:28:06 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 244.3ms, 结果code=746371, sim=0.450
+2026-06-11 22:28:07 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 260.5ms, 未匹配到 (best_sim=0.412)
+2026-06-11 22:28:07 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 234.1ms, 结果code=746371, sim=0.475
+2026-06-11 22:28:08 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 243.7ms, 结果code=746371, sim=0.470
+2026-06-11 22:28:08 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 262.3ms, 结果code=746371, sim=0.494
+2026-06-11 22:28:09 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 225.2ms, 结果code=746371, sim=0.503
+2026-06-11 22:28:09 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 242.6ms, 未匹配到 (best_sim=0.355)
+2026-06-11 22:28:10 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 248.1ms, 未匹配到 (best_sim=0.429)
+2026-06-11 22:28:10 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 244.6ms, 结果code=746371, sim=0.468
+2026-06-11 22:28:11 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 225.4ms, 结果code=746371, sim=0.510
+2026-06-11 22:28:11 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 222.1ms, 结果code=746371, sim=0.516
+2026-06-11 22:28:12 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 241.7ms, 结果code=746371, sim=0.540
+2026-06-11 22:28:12 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 232.1ms, 未匹配到 (best_sim=0.321)
+2026-06-11 22:28:13 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:84 - 单帧识别耗时 230.1ms, 未匹配到 (best_sim=0.399)
+2026-06-11 22:28:13 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 210.9ms, 结果code=746371, sim=0.573
+2026-06-11 22:28:14 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 235.2ms, 结果code=746371, sim=0.606
+2026-06-11 22:28:14 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 237.5ms, 结果code=746371, sim=0.618
+2026-06-11 22:28:15 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 226.6ms, 结果code=746371, sim=0.601
+2026-06-11 22:28:15 - AttendanceSystem.deep_face - DEBUG - deep_face_service.py:81 - 单帧识别耗时 257.3ms, 结果code=746371, sim=0.588
+2026-06-11 22:28:17 - AttendanceSystem.camera - INFO - camera.py:283 - 识别成功（眨眼验证通过）: name=林北北, similarity=0.59
+2026-06-11 22:28:17 - AttendanceSystem.hr_service - INFO - hr_service.py:91 - 打卡成功: 林北北 at 2026-06-11 22:28:17
